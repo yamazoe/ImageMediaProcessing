@@ -28,3 +28,6 @@
 - 第10週 [線形変換](https://github.com/yamazoe/ImageMediaProcessing/blob/main/week10.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yamazoe/ImageMediaProcessing/blob/main/week10.ipynb)
 
+- 第11週 [テンプレートマッチング](https://github.com/yamazoe/ImageMediaProcessing/blob/main/week11.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yamazoe/ImageMediaProcessing/blob/main/week11.ipynb)
+
